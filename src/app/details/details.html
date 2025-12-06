@@ -1,0 +1,23 @@
+<div *ngIf = "product">
+    <div class="card" style="width: 18rem;">
+        <div class="card-body">
+            <table style="font-size: 15pt;">
+                <tr>
+                    <th class="card-title">{{product.name}}</th>
+                </tr>
+                <tr>
+                    <td class="card-title">Price: {{product.price}}</td>
+                </tr>
+                <tr>
+                    <td class="card-title">Price: {{product.location}}</td>
+                </tr>
+                <tr>
+                    <td class="card-title">Price: {{product.details}}</td>
+                </tr>
+                <tr>
+                    <td class="card-title"><a class = "btn btn-success" routerLink = "/products">Go Back</a></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>
